@@ -111,11 +111,11 @@ loop() {
 			}
 		}
 
-		if(key == mod_change) {
+                if(key == mod_change) {
 			modus = (modus + 1)%3;
 		}
 
-		if(key == programming_key) {
+                if(key == programming_key) {
 			global = generateGlobalTime(h, m, s);
 			status = counting;
 		}
