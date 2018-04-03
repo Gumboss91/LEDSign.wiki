@@ -1,6 +1,7 @@
 Welcome to the LEDSign wiki!
 
-Pseudo Code:
+Pseudo Code
+
 `
 
 int h;
