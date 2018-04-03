@@ -1,8 +1,8 @@
 Welcome to the LEDSign wiki!
 
 Pseudo Code
+<pre><code>
 
-`
 
 int h;
 int m;
@@ -129,5 +129,4 @@ loop() {
 
 	display(h, m, s);
 }
-
-`
+</code></pre>
