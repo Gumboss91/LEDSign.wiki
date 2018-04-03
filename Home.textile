@@ -92,21 +92,21 @@ loop() {
 				i(s+1 > 60) {
 					s = 0;
 				} else {
-					s = s +1;
+					s = s + 1;
 				}
 			}
 			if(modus == modus_minute) {
 				i(m+1 > 60) {
 					m = 0;
 				} else {
-					m = m +1;
+					m = m + 1;
 				}
 			}
 			if(modus == modus_stunde) {
 				i(h+1 > 99) {
 					h = 0;
 				} else {
-					h = h +1;
+					h = h + 1;
 				}
 			}
 		}
